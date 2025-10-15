@@ -1,14 +1,5 @@
-# Practical examination
+# Courier Management App
 
-Solve the provided problem, using object oriented programming, C++ and Qt.
+C++ application that manages couriers, using layered arhitecture and Observer Design Pattern. Each courier has its own window with parcels that he/she has to deliver.
 
-The application must use layered architecture in order for functionalities to be graded.
-
-Do not forget to add the required tests and specifications.
-
-Using existing code is forbidden, you must start your application from scratch.
-
-For function documentation you may use:
-- http://doc.qt.io/qt-6/
-- https://en.cppreference.com/w/
-- https://www.cplusplus.com/
+The GUI is made using Qt framework. Multiple windows, including map visualization.
